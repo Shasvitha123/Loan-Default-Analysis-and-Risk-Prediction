@@ -1,0 +1,17 @@
+Features,Importance
+Age,0.13274913
+InterestRate,0.086447395
+Income,0.080489
+HasCoSigner,0.071293406
+LoanAmount,0.06497996
+MonthsEmployed,0.064170256
+HasDependents,0.059657052
+EmploymentType,0.057855517
+NumCreditLines,0.05143375
+CreditScore,0.050966427
+HasMortgage,0.049230564
+Education,0.04900919
+DTIRatio,0.04752729
+MaritalStatus,0.045956682
+LoanPurpose,0.044499587
+LoanTerm,0.04373477
